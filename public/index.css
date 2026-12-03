@@ -6,6 +6,9 @@
     scrollbar-width: none;    
     -ms-overflow-style: none; 
 }
+html{
+    scroll-behavior: smooth;
+}
 
 body::-webkit-scrollbar {
     width: 0;
@@ -240,4 +243,222 @@ footer{
     display: flex;
     flex-direction: column;
     align-items: center;   
+}
+
+/* ==================================
+   RESPONSIVE DESIGN - TABLET & MOBILE
+================================== */
+
+/* General improvements */
+html {
+    scroll-padding-top: 90px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablet and smaller devices */
+@media screen and (max-width: 768px) {
+
+    .outer {
+        padding: 8px;
+    }
+
+    main {
+        padding: 12px;
+        background-attachment: scroll;
+    }
+
+    /* Navigation */
+    nav {
+        height: auto;
+        min-height: 60px;
+        padding: 15px 10px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav h3 {
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 4px 7px;
+    }
+
+    /* All main sections */
+    .inner,
+    .inner2,
+    .inner3,
+    .inner4,
+    .inner5,
+    .inner6 {
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 12px;
+        margin: 20px 0;
+        gap: 15px;
+    }
+
+    /* Section content */
+    .left,
+    .left3,
+    .right,
+    .about,
+    .right2,
+    .Services,
+    .Projects,
+    .project,
+    .project2 {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 18px;
+    }
+
+    /* Profile image */
+    .right2 img {
+        width: 230px;
+        height: 230px;
+    }
+
+    /* Text alignment */
+    .left,
+    .left3,
+    .about,
+    .Services,
+    .Projects,
+    .right {
+        text-align: center;
+    }
+
+    .web {
+        width: 100%;
+    }
+
+    /* Contact section */
+    #contact {
+        padding: 20px 10px;
+    }
+
+    #contact .contact {
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 14px;
+    }
+
+    /* Prevent hover scaling on touch layouts */
+    .inner:hover,
+    .inner2:hover,
+    .inner3:hover,
+    .inner4:hover,
+    .inner5:hover,
+    .inner6:hover,
+    .left:hover,
+    .right:hover,
+    .about:hover,
+    .Services:hover,
+    .Projects:hover,
+    .left3:hover {
+        transform: none;
+    }
+}
+
+/* Small mobile devices */
+@media screen and (max-width: 480px) {
+
+    .outer {
+        padding: 5px;
+    }
+
+    main {
+        padding: 8px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav h3 {
+        font-size: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+        margin: 3px 5px;
+    }
+
+    .inner,
+    .inner2,
+    .inner3,
+    .inner4,
+    .inner5,
+    .inner6 {
+        padding: 15px 8px;
+        margin: 15px 0;
+    }
+
+    .left h1,
+    .left3 h1 {
+        font-size: 25px;
+    }
+
+    .web h1 {
+        font-size: 25px;
+    }
+
+    .web h2 {
+        font-size: 19px;
+    }
+
+    .web h3 {
+        font-size: 17px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .right2 img {
+        width: 190px;
+        height: 190px;
+    }
+
+    button {
+        max-width: 100%;
+        padding: 11px 20px;
+        font-size: 13px;
+    }
+
+    form {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    input,
+    textarea {
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
 }
