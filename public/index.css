@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;    
+    -ms-overflow-style: none; 
+}
+
+body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+html, body {
+    height: 100%;
+    overflow-y: scroll;      
+    background: linear-gradient(-45deg, #1a1a1a, #0d0d0d, #1a1a1a, #0d0d0d);
+    background-size: 400% 400%;
+    animation: gradientBG 25s ease infinite; 
+    color: white;
+}
+.outer {
+    width: 100%;
+    min-height: 100vh;
+    padding: 15px;
+}
+nav{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 2px solid rgba(255,255,255,0.25);
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+nav h3{
+    font-size: 22px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: cyan;
+    transform: scale(1.1);
+}
+main{
+    width: 100%;
+    padding: 20px;
+    background-image: url("https://4kwallpapers.com/images/wallpapers/dark-purple--17330.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.inner, .inner2, .inner3, .inner4, .inner5, .inner6{
+    margin: 30px 0;
+    padding: 30px;
+    border-radius: 18px;
+    transition: 0.35s ease;
+    border: 2px solid transparent;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+}
+.inner:hover,
+.inner2:hover,
+.inner3:hover,
+.inner4:hover,
+.inner5:hover,
+.inner6:hover {
+    border-color: rgb(59, 2, 59);
+    transform: scale(1.02);
+    box-shadow: 0 0 22px rgb(59, 2, 59);
+}
+.left, .left3,
+.right, .project, .project2,
+.about, .right2,
+.Services, .Projects {
+    width: 48%;
+    padding: 22px;
+    margin: 10px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    transition: 0.35s ease;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       
+    text-align: justify;       
+}
+.left h1, .left h2, .left h3,
+.left3 h1, .left3 h2, .left3 h3,
+.about h1, .about h2, .about h3,
+.Services h1, .Services h2, .Services h3,
+.Projects h1, .Projects h2, .Projects h3,
+.right h1, .right h2, .right h3,
+.right2 h1, .right2 h2, .right2 h3 {
+    text-align: center;
+}
+.inner .right button {
+    margin: 20px auto 0 auto;   
+    display: block;
+}
+.left:hover, .right:hover,
+.about:hover,
+.Services:hover, .Projects:hover,
+.left3:hover {
+    border-color:rgb(59, 2, 59);
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgb(59, 2, 59);
+}
+.inner2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.about {
+    width: 48%;
+    margin: auto;
+    line-height: 1.6;
+}
+.right2 {
+    width: 35%;
+    max-width: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right2 img{
+    width: 300px;
+    /* max-width: 330px; */
+    /* height: 450px; */
+    border-radius: 100%;
+    height: 300px;
+    /* width: 50%; */
+    object-fit: cover;
+    border: 2px solid cyan;
+}
+button{
+    width: fit-content;
+    padding: 12px 28px;
+    margin: auto;
+    border-radius: 12px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    border-color: white;
+    box-shadow: 0 0 18px white;
+}
+.inner6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.about {
+    width: 48%;
+    margin: auto;
+    line-height: 1.6;
+}
+#contact{
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    padding: 40px;
+    border-radius: 20px;
+}
+
+form {
+    width: 100%;             
+    max-width: 700px;        
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 40px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 18px;
+    border: 2px solid rgba(255,255,255,0.25);
+}
+
+input, textarea{
+    color: white;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 18px 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+input:focus, textarea:focus{
+    outline: none;
+    border-color: white;
+    background: rgba(255,255,255,0.18);
+    box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+#contact button{
+    width: 150px;
+    align-self: center;
+}
+footer{
+    text-align: center;
+    padding: 12px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
+.inner5 h1 {
+    text-align: center;
+}
+.inner2 button,
+.inner4 button {
+    display: block;      
+    margin: 0 auto;      
+}.inner2 .web,
+.inner4 .web {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
